@@ -1,0 +1,54 @@
+.viewer-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.viewer-page--centered {
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.viewer-main {
+  flex: 1;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 20px 16px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.viewer-phase-badge {
+  align-self: flex-start;
+}
+
+.viewer-diagram {
+  width: 100%;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: #fff;
+}
+
+.result-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 1.15rem;
+  font-weight: 800;
+  padding: 14px;
+  border-radius: var(--radius-md);
+}
+
+.result-banner--correct {
+  background: var(--good-surface);
+  color: var(--good);
+}
+
+.result-banner--wrong {
+  background: var(--critical-surface);
+  color: var(--critical);
+}

@@ -1,0 +1,31 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "title": "Web + DB構成（東京リージョン）",
+      "description": "常時稼働のWebアプリ。EC2 2台（アプリ層）+ RDS 1台（DB層）、Multi-AZなしのオンデマンド利用を想定。",
+      "diagramImage": "/quiz/images/q1-ec2-rds.svg",
+      "choices": ["約 $30/月", "約 $90/月", "約 $250/月", "約 $600/月"],
+      "correctChoiceIndex": 1,
+      "explanation": "EC2 t3.small x2 + RDS db.t3.micro (Multi-AZなし) のオンデマンド概算です。"
+    },
+    {
+      "id": 2,
+      "title": "静的サイト配信 + API（月間100万PV）",
+      "description": "SPAなどの静的サイトをCloudFront経由で配信し、一部の動的処理をLambdaで行う構成。月間100万PVを想定。",
+      "diagramImage": "/quiz/images/q2-s3-cloudfront.svg",
+      "choices": ["約 $5/月", "約 $40/月", "約 $150/月", "約 $400/月"],
+      "correctChoiceIndex": 1,
+      "explanation": "S3 + CloudFront + Lambdaでの軽量なAPI構成の概算です。"
+    },
+    {
+      "id": 3,
+      "title": "サーバーレスAPI構成（月間1,000万リクエスト）",
+      "description": "モバイルアプリ向けのバックエンドAPI。認証・データ取得を中心とした一般的なCRUD処理を想定。",
+      "diagramImage": "/quiz/images/q3-serverless-api.svg",
+      "choices": ["約 $5/月", "約 $15/月", "約 $40/月", "約 $120/月"],
+      "correctChoiceIndex": 2,
+      "explanation": "API Gateway (HTTP API) + Lambda(512MB, 平均300ms) + DynamoDB(オンデマンド, 読取1,000万/書込100万)の東京リージョン概算。内訳目安: Lambdaリクエスト+実行時間 ≈ $25、API Gateway ≈ $12.5、DynamoDB(読取+書込+ストレージ) ≈ $6。既存の2問と違い、AWS Pricing MCPでの実料金検証がまだのため、東京リージョンの一般的な料金体系からの概算値です。"
+    }
+  ]
+}

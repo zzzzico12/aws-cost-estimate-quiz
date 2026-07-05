@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="280" viewBox="0 0 480 280">
+  <rect width="480" height="280" fill="#f2f1ee"/>
+  <rect x="30" y="110" width="120" height="60" rx="8" fill="#1baf7a" stroke="#0b0b0b"/>
+  <text x="90" y="145" font-size="14" text-anchor="middle" fill="#fff">CloudFront</text>
+  <rect x="190" y="110" width="120" height="60" rx="8" fill="#4a3aa7" stroke="#0b0b0b"/>
+  <text x="250" y="145" font-size="14" text-anchor="middle" fill="#fff">S3 (静的サイト)</text>
+  <rect x="340" y="110" width="110" height="60" rx="8" fill="#eb6834" stroke="#0b0b0b"/>
+  <text x="395" y="140" font-size="14" text-anchor="middle" fill="#fff">Lambda</text>
+  <text x="395" y="158" font-size="12" text-anchor="middle" fill="#fff">(API)</text>
+  <line x1="150" y1="140" x2="190" y2="140" stroke="#0b0b0b" stroke-width="2"/>
+  <line x1="310" y1="140" x2="340" y2="140" stroke="#0b0b0b" stroke-width="2"/>
+  <text x="240" y="40" font-size="18" text-anchor="middle" fill="#0b0b0b">サンプル構成: 静的サイト配信 + API (月間100万PV想定)</text>
+</svg>
